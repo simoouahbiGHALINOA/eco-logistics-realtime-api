@@ -1,48 +1,40 @@
 # eco-logistics-realtime-api
 
-A typed realtime HTTP API with in-memory persistence, request validation, and health reporting.
+# ECO Logistics Realtime API
 
-## Domain
+A strict TypeScript HTTP API for registering fleet vehicles and ingesting GPS/vehicle telemetry.
 
-This repository implements a concrete logistics operations design around shipments and movement records.
+## Run and validate
 
-## Architecture
+Requires Node.js 22 or newer.
 
-- Domain-specific entity validation
-- Atomic JSON persistence with startup recovery
-- Immutable audit history
-- REST-style HTTP endpoints
-- Dependency-free runtime
-- Focused unit/integration tests
-- GitHub Actions CI
-
-## API
-
-Start with:
-
-```powershell
+```sh
 npm ci
+npm run check
+npm run lint
+npm test
 npm start
 ```
 
-- `GET /health`
-- `GET /shipments`
-- `POST /shipments`
+The service listens on `127.0.0.1:4173` by default. Override the port with `PORT`.
+
+## API
+
+- `GET /health` — service health
+- `GET /vehicles` — registered fleet vehicles
+- `POST /vehicles` — register `{ "id", "registration", "make", "model" }`
+- `POST /telemetry` — ingest `{ "id", "vehicleId", "observedAt", "latitude", "longitude", "speedKph", "headingDegrees" }`
+- `GET /telemetry?vehicleId=truck-1` — query telemetry, optionally by vehicle
+- `GET /vehicles/{id}/telemetry` — telemetry for a registered vehicle
+
+Telemetry validates timestamps, coordinate ranges, speed (0–250 km/h), heading, and the associated vehicle. Duplicate vehicle IDs/registrations and telemetry IDs are rejected. The current store is process-local memory; deployments that need durable history should connect a persistent event store.
 
 Example:
 
-```powershell
-curl.exe -H "Content-Type: application/json" -d "{\"id\":\"demo-1\",\"status\":\"active\"}" http://127.0.0.1:4173/shipments
+```sh
+curl -X POST http://127.0.0.1:4173/vehicles \
+  -H 'content-type: application/json' \
+  -d '{"id":"truck-1","registration":"AB-123","make":"Volvo","model":"FH"}'
 ```
 
-## Tests
-
-```powershell
-npm ci
-npm test
-npm run check
-```
-
-## Scope
-
-This is a complete standalone starter with real validation and persistence. It is not a hosted SaaS deployment, and external identity, scaling, and operator integrations are intentionally not included.
+See [architecture](docs/architecture.md) for boundaries and operational notes.
