@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ECO Logistics Realtime API</title>
+  <meta name="description" content="Fleet vehicle registration and validated GPS telemetry API.">
+  <style>
+    :root { color-scheme: dark; font-family: system-ui, sans-serif; background: #0c1522; color: #e8f0fa; }
+    body { max-width: 860px; margin: 0 auto; padding: 3rem 1.25rem; line-height: 1.65; }
+    h1 { color: #64d5ad; line-height: 1.15; } a { color: #80caff; } code { color: #ffd48a; }
+    .card { border: 1px solid #293c53; border-radius: 12px; padding: 1rem 1.25rem; background: #122033; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>ECO Logistics Realtime API</h1>
+    <p>Strictly validates fleet vehicles and location/motion telemetry through a small TypeScript HTTP API.</p>
+    <section class="card">
+      <h2>Fleet interface</h2>
+      <p>Register vehicles at <code>POST /vehicles</code>, ingest readings at <code>POST /telemetry</code>, and query readings by fleet or vehicle.</p>
+      <p>Coordinates, timestamps, speed, heading, identifiers, and vehicle registration are checked at the domain boundary.</p>
+    </section>
+    <p><a href="architecture.md">Architecture documentation</a> · <a href="https://github.com/simoouahbighalinoa/eco-logistics-realtime-api">Source repository</a></p>
+  </main>
+</body>
+</html>
