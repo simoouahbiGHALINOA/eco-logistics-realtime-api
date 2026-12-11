@@ -1,0 +1,8 @@
+{
+  "algorithm": "aes-256-gcm",
+  "repository": "eco-logistics-realtime-api",
+  "iv": "l5y0qgoyZLfYrENG",
+  "authTag": "lejkc6qVsYFAw9ez-pfjMw",
+  "ciphertext": "VsUUeAa0JZjoGMZ0gXY2uj5iagU4EYKwJ0BJ4CBHABWU0Y5fy9Dpdh8M3VeCMQ3NFtfG40_QUuPHK8R5ZhdS1gyjOa4oBiNyQIzLM2AtfCgIBS2vOIOj7wM1KQFTo6lxMtMyPhnZ4ridH8Nu6QIKYpNclA_wXQk18BHVmkOnGXRsXix8OwzLABDiTPPYy-gcuzBZzAFcgLEDyQzn-_Ci5bPka9yjFGFRnF14aXC85iJjyCdFKVPSgZ51ixR67mzuhxUv_gaLbyRFo0vzJalWtjkaZwHj70ieGRU12iTHNP0ihb7WSkeifbwdSCjUrChI9QKkVlX4vvni8nJ7qWnvYIzZ7c9bdRmSwTRb_NJWIKrKZWKb9SIrbjygpy4NtfKeZQYUbuLIXT90FNt1jM6RUmJroeOL-_bCh63HB893W8BoNjaFm1JCowCXKn2o04skomXSp0TQ855G39kK-gJtqq0tfwruTzmQhM2mD0lsIZ_N69kwNol7al25isQ0DoccgnSlCUppOErEKukgR24Y06t6ldixHqUAugd6xIWTqhg6sCJPvv5_OaQAx2My2KEE6yb3ZJ0OUIKUkRLahxX_qY5hseJjin6Wch-dgUtxRTam9x8a1fbKI3D7bnwNqJxglCmEBmKg9V9zFvS6V-ZUfPtw-QZAMgTx9_yfCe_n0M77_goxzrjlIceVe80SA-qxs0kteQznjT0LqFLOfk7q80CgzVmJ4Vy1GrEcXtLq3KOwvepWIVG19_breMRs6HQ6Wwi38Q",
+  "encryptedAt": "2026-12-11T09:09:39.474Z"
+}
