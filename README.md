@@ -75,13 +75,13 @@ for related projects and shared tooling.
 </div>
 
 <!-- ECO-SYS PROFILE START -->
-## 🚚 📦 📡 🔌 🧰 🍿 🦔 Logistics Realtime Api
+## 🚚 Logistics Realtime Api
 
-**About:** Strict TypeScript fleet API for vehicle registration, GPS telemetry ingestion, and vehicle-scoped readings.
+**About 📦:** Strict TypeScript fleet API for vehicle registration, GPS 📡 telemetry ingestion, and vehicle-scoped readings. | ECO-SYS
 
-🔗 **Website:** [https://simoouahbighalinoa.github.io/eco-logistics-realtime-api/](https://simoouahbighalinoa.github.io/eco-logistics-realtime-api/)
+🔌 **Website:** [https://simoouahbighalinoa.github.io/eco-logistics-realtime-api/](https://simoouahbighalinoa.github.io/eco-logistics-realtime-api/)
 
-💻 **Contribute:** Developers, researchers, educators, and community members are invited to explore, share feedback, improve documentation, and propose practical changes through issues and pull requests.
+**Contribute 🧰:** Developers, researchers, educators, and community members are invited to explore, share feedback, improve documentation, and propose practical changes through issues and pull requests. 🍿
 
-✨ **Guiding values:** Open collaboration | clear documentation | reliable, useful software.
+🦔 **Guiding values:** Open collaboration | clear documentation | reliable, useful software.
 <!-- ECO-SYS PROFILE END -->
