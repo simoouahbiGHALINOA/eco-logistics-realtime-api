@@ -73,3 +73,15 @@ for related projects and shared tooling.
 [Repository](https://github.com/simoouahbiGHALINOA/eco-logistics-realtime-api) | [README](https://github.com/simoouahbiGHALINOA/eco-logistics-realtime-api#readme) | [License](https://github.com/simoouahbiGHALINOA/eco-logistics-realtime-api/blob/main/LICENSE.md)
 
 </div>
+
+<!-- ECO-SYS PROFILE START -->
+## 🌿 Project and live website
+
+**Logistics Realtime Api** - Strict TypeScript fleet API for vehicle registration, GPS telemetry ingestion, and vehicle-scoped readings.
+
+🔗 **Website:** [https://simoouahbighalinoa.github.io/eco-logistics-realtime-api/](https://simoouahbighalinoa.github.io/eco-logistics-realtime-api/)
+
+🌍 This repository is part of ECO-SYS. Developers, researchers, educators, and community members are invited to explore the project, share feedback, improve documentation, and propose practical changes through issues and pull requests.
+
+✨ **Guiding values:** Open collaboration | clear documentation | reliable, useful software.
+<!-- ECO-SYS PROFILE END -->
